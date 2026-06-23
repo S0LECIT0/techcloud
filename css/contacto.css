@@ -1,0 +1,252 @@
+/* ===================== */
+/* ESTILOS GENERALES */
+/* ===================== */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ===================== */
+/* NAVEGACIÓN */
+/* ===================== */
+
+.nav{
+    margin-top: 10px;
+}
+
+.nav__link{
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+.nav__link:hover{
+    text-decoration: underline;
+}
+
+/* ===================== */
+/* MAIN */
+/* ===================== */
+
+.main{
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px 0;
+}
+
+/* ===================== */
+/* INFORMACIÓN */
+/* ===================== */
+
+.informacion{
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.informacion__titulo{
+    color: #0d6efd;
+    margin-bottom: 15px;
+}
+
+.informacion__texto{
+    margin-bottom: 10px;
+}
+
+/* ===================== */
+/* FORMULARIO */
+/* ===================== */
+
+.contacto{
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.contacto__titulo{
+    color: #0d6efd;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.contacto__formulario{
+    max-width: 600px;
+    margin: auto;
+}
+
+.contacto__label{
+    font-weight: bold;
+}
+
+.contacto__input,
+.contacto__textarea{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.contacto__textarea{
+    resize: vertical;
+}
+
+.contacto__boton{
+    background-color: #0d6efd;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contacto__boton:hover{
+    background-color: #0b5ed7;
+}
+
+/* ===================== */
+/* UBICACIÓN */
+/* ===================== */
+
+.ubicacion{
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.ubicacion__titulo{
+    color: #0d6efd;
+    margin-bottom: 15px;
+}
+
+.ubicacion__mapa{
+    width: 100%;
+    max-width: 900px;
+    border-radius: 10px;
+}
+
+/* ===================== */
+/* FOOTER */
+/* ===================== */
+
+.footer{
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+.footer__texto{
+    margin-bottom: 10px;
+}
+
+.footer__redes{
+    margin-bottom: 15px;
+}
+
+.footer__link{
+    color: #4da3ff;
+    text-decoration: none;
+    margin: 0 5px;
+}
+
+.footer__link:hover{
+    text-decoration: underline;
+}
+
+.footer__copyright{
+    border-top: 1px solid #444;
+    padding-top: 15px;
+}
+
+/* ===================== */
+/* RESPONSIVE */
+/* ===================== */
+
+@media (max-width: 768px){
+
+    .header__titulo{
+        font-size: 30px;
+    }
+
+    .header__subtitulo{
+        font-size: 18px;
+    }
+
+    .nav__link{
+        display: block;
+        margin: 10px 0;
+    }
+
+    .ubicacion__mapa{
+        height: 300px;
+    }
+
+}
+
+/* ===================== */
+/* RESPONSIVE CELULARES */
+/* ===================== */
+
+@media (max-width: 768px){
+
+    .main{
+        width: 95%;
+        padding: 15px 0;
+    }
+
+    h1{
+        font-size: 28px;
+    }
+
+    h2{
+        font-size: 22px;
+    }
+
+    p, li{
+        font-size: 16px;
+    }
+
+    .planes__tabla,
+    .comparacion__tabla{
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    .footer__contenido{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer__mapa{
+        width: 100%;
+        text-align: center;
+    }
+
+    iframe,
+    video,
+    img{
+        max-width: 100%;
+        height: auto;
+    }
+
+    .contacto__boton{
+        width: 100%;
+    }
+}

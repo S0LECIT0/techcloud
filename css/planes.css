@@ -1,0 +1,254 @@
+/* ===================== */
+/* ESTILOS GENERALES */
+/* ===================== */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ===================== */
+/* NAVEGACIÓN */
+/* ===================== */
+
+.nav{
+    margin-top: 10px;
+}
+
+.nav__link{
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+.nav__link:hover{
+    text-decoration: underline;
+}
+
+/* ===================== */
+/* MAIN */
+/* ===================== */
+
+.main{
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px 0;
+}
+
+/* ===================== */
+/* INTRODUCCIÓN */
+/* ===================== */
+
+.introduccion{
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.introduccion__titulo{
+    color: #0d6efd;
+    margin-bottom: 15px;
+}
+
+.introduccion__texto{
+    font-size: 18px;
+}
+
+/* ===================== */
+/* TABLA DE PLANES */
+/* ===================== */
+
+.planes{
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.planes__titulo{
+    color: #0d6efd;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.planes__tabla{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.planes__tabla th,
+.planes__tabla td{
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+}
+
+.planes__tabla th{
+    background-color: #0d6efd;
+    color: white;
+}
+
+.planes__tabla tr:nth-child(even){
+    background-color: #f2f2f2;
+}
+
+/* ===================== */
+/* VENTAJAS */
+/* ===================== */
+
+.ventajas{
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.ventajas__titulo{
+    color: #0d6efd;
+    margin-bottom: 15px;
+}
+
+.ventajas__lista{
+    margin-left: 25px;
+}
+
+.ventajas__item{
+    margin-bottom: 10px;
+}
+
+/* ===================== */
+/* PLAN RECOMENDADO */
+/* ===================== */
+
+.recomendado{
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.recomendado__titulo{
+    color: #0d6efd;
+    margin-bottom: 15px;
+}
+
+.recomendado__imagen{
+    max-width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.recomendado__texto{
+    font-size: 17px;
+}
+
+/* ===================== */
+/* FOOTER */
+/* ===================== */
+
+.footer{
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+.footer__texto{
+    margin-bottom: 8px;
+}
+
+.footer__copyright{
+    border-top: 1px solid #444;
+    padding-top: 15px;
+    margin-top: 15px;
+}
+
+/* ===================== */
+/* RESPONSIVE */
+/* ===================== */
+
+@media (max-width: 768px){
+
+    .header__titulo{
+        font-size: 30px;
+    }
+
+    .header__subtitulo{
+        font-size: 18px;
+    }
+
+    .nav__link{
+        display: block;
+        margin: 10px 0;
+    }
+
+    .planes__tabla{
+        display: block;
+        overflow-x: auto;
+    }
+
+}
+
+/* ===================== */
+/* RESPONSIVE CELULARES */
+/* ===================== */
+
+@media (max-width: 768px){
+
+    .main{
+        width: 95%;
+        padding: 15px 0;
+    }
+
+    h1{
+        font-size: 28px;
+    }
+
+    h2{
+        font-size: 22px;
+    }
+
+    p, li{
+        font-size: 16px;
+    }
+
+    .planes__tabla,
+    .comparacion__tabla{
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    .footer__contenido{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer__mapa{
+        width: 100%;
+        text-align: center;
+    }
+
+    iframe,
+    video,
+    img{
+        max-width: 100%;
+        height: auto;
+    }
+
+    .contacto__boton{
+        width: 100%;
+    }
+}
